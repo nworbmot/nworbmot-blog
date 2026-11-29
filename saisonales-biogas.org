@@ -11,9 +11,13 @@ Der von [[https://www.hertie-school.org/de/research/faculty-and-researchers/prof
 
 Was braucht ein von Wind und Sonne geprägtes Energiesystem in den 2030er und 2040er Jahren? Die Systemstudien zeigen in dieselbe Richtung: Wir brauchen Kraftwerke, die gezielt die Lücken füllen, wenn Wind und Sonne nicht genug einspeisen. In [[https://ariadneprojekt.de/publikation/report-szenarien-zur-klimaneutralitat-2045/][unseren Ariadne-Szenarien]] kommen solche Kraftwerke auf etwa 500–1.000 Volllaststunden im Jahr.
 
+
+#+CAPTION: Saisonale Erzeugung von Wasserstoffkraftwerken in den Langfristszenarien des BMWE (Quelle: [[https://langfristszenarien.de][Langfristszenarien]])
+[[./graphics/biogas_flex/h2_seasonal.png]]
+
 Kleine Biogasanlagen mit lokalen Gasspeichern können zwar ihre Stromerzeugung innerhalb eines Tages verschieben, aber nicht über Wochen oder Monate.
 
-Sinnvoller wäre deshalb, die bestehenden Erdgasspeicher zu nutzen. Dafür wird Biogas zu Biomethan aufbereitet und ins Gasnetz eingespeist. Das dabei abgetrennte CO₂ lässt sich mit grünem Wasserstoff ebenfalls zu Methan umwandeln – so wird aus derselben Menge Biomasse mehr nutzbares Gas. Wo kein Gasnetzanschluss verfügbar ist, lässt sich aus dem Biogas auch Methanol herstellen und als Flüssigkeit leicht transportieren.
+Sinnvoller wäre deshalb, die bestehenden Erdgasspeicher zu nutzen. Dafür wird Biogas zu Biomethan aufbereitet und ins Gasnetz eingespeist. Das dabei abgetrennte CO₂ lässt sich mit grünem Wasserstoff ebenfalls zu Methan umwandeln – so wird aus derselben Menge Biomasse mehr nutzbares Gas. Wo kein Gasnetzanschluss verfügbar ist, lässt sich aus dem Biogas auch [[./methanol-faq.html][Methanol herstellen]] und als Flüssigkeit leicht transportieren.
 
 Das eröffnet auch bestehenden Biogasanlagen eine Perspektive, wenn ihre EEG-Förderung ausläuft.
 
@@ -21,7 +25,9 @@ Als Substrate sollten dabei nur nachhaltige Abfälle, Gülle und Reststoffe dien
 
 Nachhaltige Biomasse ist knapp. Wir sollten sie gezielt dort einsetzen, wo eine direkte Elektrifizierung kaum möglich ist: als Brennstoff für Spitzenkraftwerke, für schwer elektrifizierbare Sektoren und als Rohstoff.
 
-[[https://ariadneprojekt.de/publikation/report-szenarien-zur-klimaneutralitat-2045/][Unsere Ariadne-Szenarien]] – eine Aktualisierung folgt nächste Woche
+[[https://ariadneprojekt.de/publikation/report-szenarien-zur-klimaneutralitat-2045/][Unsere Ariadne-Szenarien 2025]]
+
+[[https://ariadneprojekt.de/publikation/report-die-energiewende-kosteneffizient-weiterdenken-ariadne-szenarienupdate-2026/][Aktualisierte Ariadne-Szenarien November 2026]], in denen in einem Szenario ,,EOpt'' Wasserstoff für die Dunkelflaute mit einer Mischung aus Biomethan und mit BECCS kompensiertem Erdgas ersetzt wird.
 
 [[https://nworbmot.org/blog/flexibility-biogas.html][Mehr zur Rolle von Biogas]]
 
@@ -91,8 +97,8 @@ Damit entscheidet der Markt über die Verwendung des Biomethans – innerhalb ei
 Heute wird ungefähr 80 TWh/a Biogas produziert, von denen rund 13 TWh/a zu Biomethan aufbereitet und ins Gasnetz eingespeist wird ([[https://www.dena.de/infocenter/produktion-und-nutzung-von-biomethan-in-deutschland/][dena, 2026]]).
 
 Laut Fachverband Biogas "besteht in Deutschland ein Biogaspotential von 130 TWh von dem 60%
-für eine Aufbereitung zu Biomethan genutzt werden könnte (78 TWh). Zusammen mit dem zusätzlichen Po-
-tential von 72 TWh an synthetischem Methan (Methanisierung von CO2 und H2 aus der Elektrolyse) besteht ein
+für eine Aufbereitung zu Biomethan genutzt werden könnte (78 TWh). Zusammen mit dem zusätzlichen
+Potential von 72 TWh an synthetischem Methan (Methanisierung von CO2 und H2 aus der Elektrolyse) besteht ein
 nationales Gesamtpotential für Biomethan in Höhe von 150 TWh." ([[https://www.biogas.org/fileadmin/redaktion/dokumente/presse/branchenzahlen/26-03-06_Branchenzahlenreport_2025_final.pdf][Fachverband Biogas, 2026]]).
 
 
@@ -146,4 +152,7 @@ Z.B. von [[https://www.dena.de/fileadmin/dena/Publikationen/PDFs/2025/Branchenba
 
 [[./graphics/saisonales-biogas/biomethan-preise.png]]
 
-
+Biomethan aus Gülle ist teurer, weil es neben Methan auch negative
+Emissionen liefert, die durch die Vermeidung von klimaschädlichen
+Methan-Emissionen bei offener Lagerung entstehen. Diese negativen
+Emissionen werden mit THG-Zertifikaten vergütet.
