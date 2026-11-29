@@ -7,6 +7,8 @@ First Posted: 2026.02.09, [[https://github.com/nworbmot/nworbmot-blog][Last Revi
 
 [[https://bsky.app/profile/nworbmot.bsky.social/post/3meh344vkw224][Parallel BlueSky post]]
 
+[[https://news.ycombinator.com/item?id=47627061][Hacker News post]]
+
 [[https://xenetwork.org/ets/episodes/episode-273-can-solar-and-batteries-power-the-world/][Energy Transition Show podcast]]
 
 Solar and batteries are cheap enough that most people can get most of
@@ -59,6 +61,14 @@ more strongly in the winter.
 
 
 [[./graphics/solar-battery-world-260330/cost_distribution-reverse-wind-2030.png]]
+
+90% of the population lives within 45 degrees of the equator. In this
+region, the cost of solar-battery systems remains low and doesn't need
+to be supplemented with wind. Above 45 degrees, wind helps to keep
+down system costs.
+
+[[./graphics/solar-battery-world-260330/population-sys_cost.png]]
+
 
 What conclusions can we draw?
 
@@ -317,15 +327,6 @@ al, 2025]]).
   :PROPERTIES:
   :CUSTOM_ID: more
   :END:
-
-** Population density versus system cost in one plot
-
-Most of the population lives within 45 degrees of the equator. In this
-region, the cost of solar-battery systems remains low and doesn't need
-to be supplemented with wind. Above 45 degrees, wind helps to keep
-down system costs.
-
-[[./graphics/solar-battery-world-260330/population-sys_cost.png]]
 
 ** Additional plots for main 90% solar-battery scenario
 
