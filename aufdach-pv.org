@@ -1,0 +1,28 @@
+#+TITLE: Spart Aufdach-PV Netzkosten und Systemkosten?
+#+OPTIONS: toc:nil
+
+First Posted: 2026.11.30, [[https://github.com/nworbmot/nworbmot-blog][Revision History]], Author: [[https://www.nworbmot.org/][Tom Brown]]
+
+[[https://lnkd.in/p/dM44c8k8][Parallel LinkedIn post]]
+
+Kurze Version: kaum. Netzdienliche Heimspeicher können aber helfen, Winterspitzen zu glätten. Dafür müssen sie entsprechend gesteuert werden.
+
+[[https://lnkd.in/p/d7emBuZd][Viele]] in der deutschen Debatte zitieren gerade [[https://doi.org/10.1016/j.apenergy.2024.122721][ein Papier]] von Parisa Rahdan, Elisabeth Zeyen, Cristóbal J. Gallego Castillo und Marta Victoria von 2024, in dessen Abstract prominent steht, dass „distributed PV“ (verteilte PV) sowohl Verteilnetzkapazität als auch Systemkosten spart.
+
+Ich habe die Entwicklung der Software [[https://github.com/PyPSA/pypsa][PyPSA]] sowie des europäischen Modells [[https://github.com/PyPSA/pypsa-eur][PyPSA-Eur]] geleitet und kenne mich mit dem Modell gut aus.
+
+Buddelt man etwas tiefer, sieht man, was im Abstract unter „distributed PV“ zusammengefasst wird. In den Abbildungen 3 und 4 heißt die Variante „distributed generation“ und umfasst sowohl Aufdach-PV als auch Heimspeicher. Wie viel von der Netzeinsparung auf die Aufdach-PV entfällt, sieht man im Supplement.
+
+Im Supplementary Material wurden für Szenario B drei Fälle verglichen: Aufdach-PV mit Heimspeichern, Heimspeicher allein und ein Fall ohne beides. Den größten Teil der Einsparung bei der vereinfacht modellierten Verteilnetzkapazität liefern in diesem Vergleich die Heimspeicher, siehe Abbildung S25. Am Tag der Spitzenlast im Winter scheint die Sonne selten zur richtigen Zeit, aber die Speicher können helfen, die Abendspitze zu glätten, indem sie während der Spitze entladen und erst in den frühnächtlichen Stunden wieder laden. Aufdach-PV bringt einen kleinen zusätzlichen Vorteil, aber hier muss man mitdenken, dass wir über ganz Europa mitteln, inklusive des sonnigen Südens. Für diese Sensitivität Heimspeicher/Aufdach-PV wurde nur ein Wetterjahr herangezogen, für die Dimensionierung des Netzes müsste man mehrere berücksichtigen.
+
+[[./graphics/parisa-s25.png]]
+
+Die angenommenen Investitionskosten für Aufdach-PV-Anlagen im Papier liegen auch deutlich unter den Preisen, die für kleine Dachanlagen in Deutschland heute aufgerufen werden. Die folgenden Kostenannahmen vom Papier sind für 2030 prognostiziert und in Euro von 2015 angegeben.
+
+Aufdach-PV: Invest 636,7 €/kW, FOM 1,42 %/a, 40 Jahre, WACC 4 % => Fixkosten 41,2 €/kW/a, bei 1000 h/a: LCOE 41,2 €/MWh.
+
+Freifläche: Invest 347,6 €/kW, FOM 2,48 %/a, 40 Jahre, WACC 7 % => Fixkosten 34,7 €/kW/a, bei 1000 h/a: LCOE 34,7 €/MWh
+
+Umgerechnet auf den deutschen Preisstand von Oktober 2026 liegen die modellierten Stromgestehungskosten für Freiflächen-PV bei rund 46,4 €/MWh und damit nahe am mittleren Zuschlagswert der Juli-Auktion von 48,2 €/MWh auf derselben Preisbasis. Bei Aufdach-PV sind es rund 55,2 €/MWh. Das entspricht etwa 45 % der im Oktober geltenden Einspeisevergütung für Volleinspeisung in der Leistungsstufe bis 10 kW (122,2 €/MWh).
+
+Würde man für kleine deutsche Aufdach-PV-Anlagen mit Investitionskosten von 1.500 €/kW rechnen, käme man bei sonst gleichen Annahmen auf rund 97 €/MWh in Euro von 2026. Es ist fraglich, ob der modellierte Vorteil bei den Systemkosten unter diesen Annahmen bestehen bliebe.
